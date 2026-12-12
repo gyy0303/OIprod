@@ -53,8 +53,8 @@ int rng_sum(int l,int r,int ll,int rr,int pos){
 	return ans;
 }
 signed main(){
-    freopen("sequence.in", "r", stdin);
-    freopen("sequence.out", "w", stdout);
+    freopen("sequence.in","r",stdin);
+    freopen("sequence.out","w",stdout);
     scanf("%lld%lld",&n,&m);
     init(1,n,1);
     for(int i=1,l,r,s,e;i<=m;i++){
