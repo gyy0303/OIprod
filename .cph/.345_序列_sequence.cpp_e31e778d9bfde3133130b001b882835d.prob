@@ -1,1 +1,0 @@
-{"name":"345_序列（sequence）","url":"https://oj.gxyzsyzx.com/d/AKRC/p/345","interactive":false,"memoryLimit":268435456,"timeLimit":2000,"group":"Hydro","tests":[{"id":1797061824632,"input":"5 2\n1 5 2 10\n2 4 1 1","output":"3"}],"srcPath":"c:\\Users\\高新一中\\Documents\\345_序列_sequence.cpp","local":false}
